@@ -1,0 +1,21 @@
+# Name | Feed link | Topic
+# To remove a source, delete its line or put # in front of it.
+# Topics become Telegram hashtags: #dental  #ai  #medtech  #health
+
+# --- Dental ---
+Dentistry Today | https://www.dentistrytoday.com/feed/ | dental
+ITI Blog | https://blog.iti.org/feed/ | dental
+iDD | https://instituteofdigitaldentistry.com/feed/ | dental
+Dentistry.co.uk | https://dentistry.co.uk/feed/ | dental
+Dentistry.co.uk Lab | https://dentistry.co.uk/laboratory/feed/ | dental
+
+# --- AI ---
+TLDR AI | https://tldr.tech/api/rss/ai | ai
+TechCrunch AI | https://techcrunch.com/category/artificial-intelligence/feed/ | ai
+Hugging Face | https://huggingface.co/blog/feed.xml | ai
+# The Batch has no RSS feed, so the bot looks for new issue numbers on the page itself.
+The Batch | https://www.deeplearning.ai/the-batch/ | ai | /the-batch/issue-(\d+)
+
+# --- Medical devices and health ---
+MedTech Dive | https://www.medtechdive.com/feeds/news/ | medtech
+STAT | https://www.statnews.com/feed/ | health
