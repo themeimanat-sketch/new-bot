@@ -1,6 +1,8 @@
 {
  "https://blog.iti.org/feed/": {
   "seen": [
+   "64b874ccbf41",
+   "e23e383e2a75",
    "222f4e448ae9",
    "fa1df1adc7ab",
    "0a9c3dad8623",
@@ -18,13 +20,13 @@
    "a90d4f996bb1",
    "adaa9db93241",
    "95af9038ee44",
-   "cf0327a10c81",
-   "64b874ccbf41",
-   "e23e383e2a75"
+   "cf0327a10c81"
   ]
  },
  "https://dentistry.co.uk/feed/": {
   "seen": [
+   "76d16b064bf0",
+   "ca2a08399818",
    "013449f1f9ff",
    "cddebe278308",
    "ea8fcadced62",
@@ -40,9 +42,7 @@
    "6c3473a333a6",
    "ca84f1911e13",
    "0b686a2a8a8d",
-   "ff7233e0990e",
-   "76d16b064bf0",
-   "ca2a08399818"
+   "ff7233e0990e"
   ]
  },
  "https://dentistry.co.uk/laboratory/feed/": {
@@ -69,6 +69,7 @@
  },
  "https://huggingface.co/blog/feed.xml": {
   "seen": [
+   "67626c11204e",
    "52890464b930",
    "69748ed58227",
    "26040c66e29c",
@@ -167,8 +168,7 @@
    "d21068479952",
    "f1c76f23a788",
    "9b54a38fa1b1",
-   "966123ef613d",
-   "67626c11204e"
+   "966123ef613d"
   ]
  },
  "https://instituteofdigitaldentistry.com/feed/": {
@@ -197,6 +197,8 @@
  },
  "https://techcrunch.com/category/artificial-intelligence/feed/": {
   "seen": [
+   "125c1291bcb9",
+   "d73394df9909",
    "9c8ccf01698e",
    "f04b1baec72b",
    "00c8792a290a",
@@ -234,13 +236,12 @@
    "0160cfa9012b",
    "6177c34abf61",
    "170547d83ed4",
-   "b2c1c3eca715",
-   "125c1291bcb9",
-   "d73394df9909"
+   "b2c1c3eca715"
   ]
  },
  "https://tldr.tech/api/rss/ai": {
   "seen": [
+   "65d644e6d21e",
    "76c67bf90a7a",
    "b37cc94540db",
    "45ed714e7444",
@@ -259,8 +260,7 @@
    "efd22f243bbc",
    "3a9aa215e6e2",
    "065d8468747d",
-   "5c8925483227",
-   "65d644e6d21e"
+   "5c8925483227"
   ]
  },
  "https://www.deeplearning.ai/the-batch/": {
@@ -268,6 +268,10 @@
  },
  "https://www.dentistrytoday.com/feed/": {
   "seen": [
+   "404f51966fd3",
+   "555e32dabca9",
+   "2e958baf110d",
+   "cbff350b87ac",
    "abd9390881dd",
    "b7fcd0f4aa56",
    "a94b1183b739",
@@ -284,14 +288,13 @@
    "eda8ee84f42c",
    "4603dd0f14c9",
    "6ee83e634bb1",
-   "404f51966fd3",
-   "555e32dabca9",
-   "2e958baf110d",
-   "cbff350b87ac"
+   "6cc652299871",
+   "96ff31dd3403"
   ]
  },
  "https://www.medtechdive.com/feeds/news/": {
   "seen": [
+   "779a56dabf62",
    "f8bd75824388",
    "7b6c594210a4",
    "9259daeff233",
@@ -300,12 +303,13 @@
    "0dedf42d6470",
    "7cc36941905d",
    "09213e5c04e7",
-   "1f5d7fc7fe0c",
-   "779a56dabf62"
+   "1f5d7fc7fe0c"
   ]
  },
  "https://www.statnews.com/feed/": {
   "seen": [
+   "51334151e46f",
+   "cd127649fa18",
    "88915fc8cb1b",
    "e432bd51ca91",
    "00a61efee724",
@@ -343,9 +347,7 @@
    "94c8aaa4c722",
    "e8ee09b99c8f",
    "e61198a49faf",
-   "ec13b0bfa60d",
-   "51334151e46f",
-   "cd127649fa18"
+   "ec13b0bfa60d"
   ]
  }
 }
