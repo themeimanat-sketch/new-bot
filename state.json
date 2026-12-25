@@ -241,6 +241,7 @@
  },
  "https://tldr.tech/api/rss/ai": {
   "seen": [
+   "5c8925483227",
    "65d644e6d21e",
    "76c67bf90a7a",
    "b37cc94540db",
@@ -260,7 +261,7 @@
    "efd22f243bbc",
    "3a9aa215e6e2",
    "065d8468747d",
-   "5c8925483227"
+   "a03b7109fe6f"
   ]
  },
  "https://www.deeplearning.ai/the-batch/": {
@@ -270,6 +271,10 @@
   "seen": [
    "404f51966fd3",
    "555e32dabca9",
+   "4603dd0f14c9",
+   "6ee83e634bb1",
+   "6cc652299871",
+   "96ff31dd3403",
    "2e958baf110d",
    "cbff350b87ac",
    "abd9390881dd",
@@ -286,14 +291,13 @@
    "db36bdd9e71d",
    "cbc087800477",
    "eda8ee84f42c",
-   "4603dd0f14c9",
-   "6ee83e634bb1",
-   "6cc652299871",
-   "96ff31dd3403"
+   "46f76b5c40b3",
+   "b8df060785b3"
   ]
  },
  "https://www.medtechdive.com/feeds/news/": {
   "seen": [
+   "1f5d7fc7fe0c",
    "779a56dabf62",
    "f8bd75824388",
    "7b6c594210a4",
@@ -303,7 +307,7 @@
    "0dedf42d6470",
    "7cc36941905d",
    "09213e5c04e7",
-   "1f5d7fc7fe0c"
+   "c20c563aa15c"
   ]
  },
  "https://www.statnews.com/feed/": {
