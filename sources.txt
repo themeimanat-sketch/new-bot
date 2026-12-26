@@ -14,7 +14,7 @@ TLDR AI | https://tldr.tech/api/rss/ai | ai
 TechCrunch AI | https://techcrunch.com/category/artificial-intelligence/feed/ | ai
 Hugging Face | https://huggingface.co/blog/feed.xml | ai
 # The Batch has no RSS feed, so the bot looks for new issue numbers on the page itself.
-The Batch | https://www.deeplearning.ai/the-batch/ | ai | /the-batch/issue-(\d+)
+The Batch | https://rsshub.bestblogs.dev/deeplearning/the-batch | ai
 
 # --- Medical devices and health ---
 MedTech Dive | https://www.medtechdive.com/feeds/news/ | medtech
