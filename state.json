@@ -199,6 +199,8 @@
   "seen": [
    "170547d83ed4",
    "b2c1c3eca715",
+   "45813eb20e34",
+   "b41328d61c54",
    "125c1291bcb9",
    "d73394df9909",
    "9c8ccf01698e",
@@ -236,9 +238,7 @@
    "1cd422fac6e8",
    "573baa22f4c7",
    "0160cfa9012b",
-   "6177c34abf61",
-   "45813eb20e34",
-   "b41328d61c54"
+   "6177c34abf61"
   ]
  },
  "https://tldr.tech/api/rss/ai": {
@@ -267,6 +267,7 @@
   ]
  },
  "https://www.deeplearning.ai/the-batch/": {
+  "alerted": true,
   "down_since": 1798165997
  },
  "https://www.dentistrytoday.com/feed/": {
@@ -275,6 +276,8 @@
    "555e32dabca9",
    "4603dd0f14c9",
    "6ee83e634bb1",
+   "cbc087800477",
+   "eda8ee84f42c",
    "46f76b5c40b3",
    "b8df060785b3",
    "6cc652299871",
@@ -293,23 +296,23 @@
    "98bf84978be6",
    "5e69304f1fd1",
    "db36bdd9e71d",
-   "cbc087800477",
-   "eda8ee84f42c"
+   "33835e418e51",
+   "b595978ecf9f"
   ]
  },
  "https://www.medtechdive.com/feeds/news/": {
   "seen": [
-   "1f5d7fc7fe0c",
+   "c20c563aa15c",
    "779a56dabf62",
    "f8bd75824388",
-   "c20c563aa15c",
    "7b6c594210a4",
    "9259daeff233",
    "df8e189fdd32",
    "57d1d16c07a9",
    "0dedf42d6470",
    "7cc36941905d",
-   "09213e5c04e7"
+   "09213e5c04e7",
+   "1f5d7fc7fe0c"
   ]
  },
  "https://www.statnews.com/feed/": {
