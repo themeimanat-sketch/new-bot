@@ -1,6 +1,5 @@
 {
  "https://blog.iti.org/feed/": {
-  "down_since": 1798353659,
   "seen": [
    "64b874ccbf41",
    "e23e383e2a75",
@@ -312,6 +311,7 @@
   "down_since": 1798165997
  },
  "https://www.dentistrytoday.com/feed/": {
+  "down_since": 1798354862,
   "seen": [
    "404f51966fd3",
    "555e32dabca9",
