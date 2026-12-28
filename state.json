@@ -1,6 +1,5 @@
 {
  "https://blog.iti.org/feed/": {
-  "down_since": 1798454448,
   "seen": [
    "64b874ccbf41",
    "e23e383e2a75",
@@ -177,8 +176,9 @@
   ]
  },
  "https://instituteofdigitaldentistry.com/feed/": {
-  "down_since": 1798454448,
   "seen": [
+   "4c8f780230b2",
+   "7be50d49200b",
    "09a9612ef675",
    "b603bdc4a754",
    "1f70a9eac494",
@@ -197,8 +197,8 @@
    "e6bcfb30d35f",
    "8c38f854b34b",
    "aff827384494",
-   "4c8f780230b2",
-   "7be50d49200b"
+   "71b40f069c49",
+   "874cd9d8debc"
   ]
  },
  "https://rsshub.bestblogs.dev/deeplearning/the-batch": {
