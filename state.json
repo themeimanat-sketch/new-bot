@@ -257,6 +257,8 @@
    "be0c1689826e",
    "20ef8f16fc8b",
    "91958a597ca8",
+   "d94e449c625c",
+   "f1ea883f1206",
    "7f5263816587",
    "d8dc4330fcca",
    "1d6a6d501789",
@@ -292,9 +294,7 @@
    "1847ea4fb5a3",
    "a8567ac3c0e4",
    "47faceabab2e",
-   "c75627c07cd9",
-   "d94e449c625c",
-   "f1ea883f1206"
+   "c75627c07cd9"
   ]
  },
  "https://tldr.tech/api/rss/ai": {
@@ -369,17 +369,17 @@
  },
  "https://www.medtechdive.com/feeds/news/": {
   "seen": [
-   "1f5d7fc7fe0c",
+   "c20c563aa15c",
    "779a56dabf62",
    "f8bd75824388",
-   "c20c563aa15c",
    "7b6c594210a4",
    "9259daeff233",
    "df8e189fdd32",
    "57d1d16c07a9",
    "0dedf42d6470",
    "7cc36941905d",
-   "09213e5c04e7"
+   "09213e5c04e7",
+   "1f5d7fc7fe0c"
   ]
  },
  "https://www.statnews.com/feed/": {
