@@ -317,6 +317,7 @@
    "065d8468747d",
    "3a9aa215e6e2",
    "efd22f243bbc",
+   "8fa30727f04e",
    "80d62a799856",
    "d33684fae381",
    "a03b7109fe6f",
@@ -335,8 +336,7 @@
    "1035648d2bb2",
    "7d3073f1ab1a",
    "8d604e4674f6",
-   "1f55f14b8c48",
-   "8fa30727f04e"
+   "1f55f14b8c48"
   ]
  },
  "https://www.deeplearning.ai/the-batch/": {
@@ -399,17 +399,17 @@
  },
  "https://www.medtechdive.com/feeds/news/": {
   "seen": [
-   "1f5d7fc7fe0c",
+   "c20c563aa15c",
    "779a56dabf62",
    "f8bd75824388",
-   "c20c563aa15c",
    "7b6c594210a4",
    "9259daeff233",
    "df8e189fdd32",
    "57d1d16c07a9",
    "0dedf42d6470",
    "7cc36941905d",
-   "09213e5c04e7"
+   "09213e5c04e7",
+   "1f5d7fc7fe0c"
   ]
  },
  "https://www.statnews.com/feed/": {
