@@ -1,5 +1,6 @@
 {
  "https://blog.iti.org/feed/": {
+  "down_since": 1798645857,
   "seen": [
    "64b874ccbf41",
    "e23e383e2a75",
@@ -269,8 +270,8 @@
    "ca32373da722",
    "208aef7a332f",
    "3bab15c3cb01",
-   "a12039ab5744",
-   "d3cd5d84a6bb",
+   "c362e08ff2a3",
+   "fd4f1e2541cf",
    "307960b2b700",
    "7cda26d592fa",
    "2baef4367940",
@@ -309,8 +310,8 @@
    "d725068dc772",
    "ba19e5cf6934",
    "e6b031edacd4",
-   "c362e08ff2a3",
-   "fd4f1e2541cf"
+   "a12039ab5744",
+   "d3cd5d84a6bb"
   ]
  },
  "https://tldr.tech/api/rss/ai": {
@@ -401,17 +402,17 @@
  },
  "https://www.medtechdive.com/feeds/news/": {
   "seen": [
-   "1f5d7fc7fe0c",
+   "c20c563aa15c",
    "779a56dabf62",
    "f8bd75824388",
-   "c20c563aa15c",
    "7b6c594210a4",
    "9259daeff233",
    "df8e189fdd32",
    "57d1d16c07a9",
    "0dedf42d6470",
    "7cc36941905d",
-   "09213e5c04e7"
+   "09213e5c04e7",
+   "1f5d7fc7fe0c"
   ]
  },
  "https://www.statnews.com/feed/": {
