@@ -75,6 +75,7 @@
  },
  "https://huggingface.co/blog/feed.xml": {
   "seen": [
+   "966123ef613d",
    "67626c11204e",
    "52890464b930",
    "69748ed58227",
@@ -174,7 +175,7 @@
    "d21068479952",
    "f1c76f23a788",
    "9b54a38fa1b1",
-   "966123ef613d"
+   "bd9980bea664"
   ]
  },
  "https://instituteofdigitaldentistry.com/feed/": {
@@ -412,17 +413,17 @@
  },
  "https://www.medtechdive.com/feeds/news/": {
   "seen": [
-   "1f5d7fc7fe0c",
+   "c20c563aa15c",
    "779a56dabf62",
    "f8bd75824388",
-   "c20c563aa15c",
    "7b6c594210a4",
    "9259daeff233",
    "df8e189fdd32",
    "57d1d16c07a9",
    "0dedf42d6470",
    "7cc36941905d",
-   "09213e5c04e7"
+   "09213e5c04e7",
+   "1f5d7fc7fe0c"
   ]
  },
  "https://www.statnews.com/feed/": {
