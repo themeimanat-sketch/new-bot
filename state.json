@@ -1,5 +1,6 @@
 {
  "https://blog.iti.org/feed/": {
+  "down_since": 1798787446,
   "seen": [
    "64b874ccbf41",
    "e23e383e2a75",
@@ -393,6 +394,8 @@
    "deaea7f56a9f",
    "064cfbe1f8f1",
    "fd52ba0d4bfd",
+   "0a042f25d336",
+   "c0c8e957d112",
    "ca288ec2df47",
    "fe28c2a96af2",
    "21fd913055d9",
@@ -411,8 +414,8 @@
    "dcf9eaa82b2f",
    "3a69e85ed36b",
    "83629ced2983",
-   "0a042f25d336",
-   "c0c8e957d112"
+   "6b1aa32ae5a2",
+   "8997d4512f30"
   ]
  },
  "https://www.medtechdive.com/feeds/news/": {
